@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import 'tailwindcss';
+
+@utility large-heading {
+    font: 700 45px 'Inter', 'sans-serif';
+}
+
+@utility heading1 {
+    font: 600 32px 'Inter', 'sans-serif';
+}
+
+@utility heading2 {
+    font: 600 24px 'Inter', 'sans-serif';
+}
+
+@utility body {
+    font: 500 16px 'Inter', 'sans-serif';
+}
+
+@utility cta {
+    font: 600 14px 'Inter', 'sans-serif';
+}
+
+@utility priority1 {
+    font: 700 20px 'Inter', 'sans-serif';
+}
+
+@utility priority2 {
+    font: 600 18px 'Inter', 'sans-serif';
+}
+
+@utility priority3 {
+    font: 400 16px 'Inter', 'sans-serif';
+}
+
+@utility context {
+    font: 400 12px 'Inter', 'sans-serif';
+}
